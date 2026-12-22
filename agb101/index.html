@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AGB 101 – পরীক্ষার নোটস</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fbfaf7;--sf:#fff;--tx:#23262b;--mu:#6b7280;--ac:#2f6f5e;--acs:#e6f1ed;--bd:#e5e2db;--st:#d99a1e;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171a;--sf:#1c2024;--tx:#e4e6e8;--mu:#9aa1a9;--ac:#6fc2a8;--acs:#1d2b27;--bd:#2c3136;--st:#f0b94a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171a;--sf:#1c2024;--tx:#e4e6e8;--mu:#9aa1a9;--ac:#6fc2a8;--acs:#1d2b27;--bd:#2c3136;--st:#f0b94a;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 96px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Hind Siliguri","Noto Sans Bengali","Lohit Bengali",system-ui,sans-serif;font-size:var(--fs,18px);line-height:1.75;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--bd)}
+.bar{display:flex;align-items:center;gap:8px;max-width:760px;margin:0 auto;padding:8px 14px}
+.bar b{flex:1;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:inherit;font-size:14px;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:8px;min-width:38px;height:34px;padding:0 8px;cursor:pointer}
+button:active{background:var(--acs)}
+nav{display:flex;gap:6px;overflow-x:auto;max-width:760px;margin:0 auto;padding:0 14px 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--mu);text-decoration:none;border:1px solid var(--bd);border-radius:99px;padding:2px 11px;background:var(--sf)}
+nav a.on{color:var(--ac);border-color:var(--ac);background:var(--acs);font-weight:600}
+#pg{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:18px 16px 70px}
+h1{font-size:1.35em;line-height:1.35;margin:2.4em 0 .7em;padding-top:.2em;color:var(--ac);border-top:1px solid var(--bd);padding-top:1em}
+h1.doc{font-size:1.6em;border:0;margin-top:.3em;color:var(--tx)}
+h2{font-size:1.15em;margin:1.9em 0 .4em;color:var(--tx);border-left:4px solid var(--ac);padding-left:10px}
+h3{font-size:1.02em;margin:1.5em 0 .3em;color:var(--ac)}h4{font-size:1em;margin:1.2em 0 .2em;color:var(--mu)}
+p{margin:.55em 0}
+blockquote{margin:.8em 0;padding:.5em 14px;background:var(--acs);border-radius:10px;border:1px solid var(--bd);font-size:.95em}
+blockquote p{margin:.4em 0}
+strong{font-weight:600;color:var(--tx)}
+ul,ol{padding-left:1.3em}li{margin:.3em 0}
+.star{color:var(--st);font-size:.9em}
+hr{border:0;border-top:1px dashed var(--bd);margin:1.6em 0}
+.tw{overflow-x:auto;margin:.8em 0;border:1px solid var(--bd);border-radius:10px;background:var(--sf)}
+table{border-collapse:collapse;width:100%;min-width:420px;font-size:.88em;line-height:1.5}
+th{text-align:left;background:var(--acs);color:var(--ac);padding:8px 10px}
+td{padding:8px 10px;border-top:1px solid var(--bd);vertical-align:top}
+#up{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:20;border-radius:99px;display:none}
+</style></head><body>
+<header><div class="bar"><a href="../" style="flex:none;color:var(--ac);text-decoration:none;font-size:15px;font-weight:600;padding:6px 6px 6px 0">← সব নোট</a><b>AGB 101</b>
+<button id="fm" aria-label="ছোট">A−</button><button id="fp" aria-label="বড়">A+</button><button id="th" aria-label="থিম">◐</button></div>
+<nav id="nv"><a href="#c1" data-t="c1">১ · Functions of Management</a><a href="#c2" data-t="c2">২ · Planning in Management</a><a href="#c3" data-t="c3">৩ · Organizing Function of Management</a><a href="#c4" data-t="c4">৪ · Directing Function of Management</a><a href="#c5" data-t="c5">৫ · Staffing Function of Management</a><a href="#c6" data-t="c6">৬ · Controlling Function of Management</a></nav><div id="pg"></div></header>
+<main><h1 id="top" class="doc">AGB 101 – Principles of Management</h1>
+<p><strong>পরীক্ষার বাংলা নোটস (সহজ ভাষা + উদাহরণ)</strong></p>
+<p>এই নোটস তোমার স্লাইডের সব টপিক অনুসারে সাজানো। ইংরেজি definition ও গুরুত্বপূর্ণ লাইনগুলো ইংরেজিতেই রাখা হয়েছে (পরীক্ষায় সরাসরি লিখতে পারবে), সাথে বাংলায় সহজ ব্যাখ্যা ও উদাহরণ দেওয়া আছে।</p>
+<p><strong>চিহ্ন:</strong> <span class="star">★</span> = স্লাইডে &ldquo;100%&rdquo; / &ldquo;must&rdquo; / &ldquo;Def + eg&rdquo; লেখা, তাই আসার সম্ভাবনা বেশি।</p>
+<p><strong>চলমান উদাহরণ:</strong> পুরো নোটসে আমরা একটি <strong>ডেইরি ফার্ম (গরুর খামার)</strong> এর উদাহরণ ব্যবহার করব। ধরো, রহিম সাহেব একটি ডেইরি ফার্ম শুরু করতে চান।</p>
+<hr />
+<h1 id="c1">অধ্যায় ১: Functions of Management (ব্যবস্থাপনার কার্যাবলি)</h1>
+<h2>মূল লাইন (Direct Text)</h2>
+<blockquote>
+<p>Mainly there are six functions of management: <strong>planning, organizing, staffing, coordinating, directing and controlling</strong>. These functions separate the management process from other business functions such as marketing, accounting and finance.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> ব্যবস্থাপনার মূল ৬টি কাজ আছে: পরিকল্পনা, সংগঠিত করা, কর্মী নিয়োগ, সমন্বয়, নির্দেশনা ও নিয়ন্ত্রণ। এই কাজগুলোই ব্যবস্থাপনাকে মার্কেটিং, হিসাব, ফাইন্যান্স ইত্যাদি অন্য ব্যবসায়িক কাজ থেকে আলাদা করে।</p>
+<blockquote>
+<p>নোট: স্লাইডে &ldquo;six&rdquo; লেখা, কিন্তু ৫টি শিরোনামে আলোচনা করা হয়েছে, কারণ Coordinating ও Directing একসাথে আলোচনা করা হয়েছে।</p>
+</blockquote>
+<p><strong>মনে রাখার কৌশল:</strong> <strong>P-O-S-C-D-C</strong> → <em>Planning, Organizing, Staffing, Coordinating, Directing, Controlling</em></p>
+<h2>৫টি ফাংশনের সারসংক্ষেপ (Matching / Table / Fill in the blanks এর জন্য <span class="star">★</span>)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ফাংশন</th>
+<th>বাংলা</th>
+<th>এক লাইনে মূল কথা</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planning</td>
+<td>পরিকল্পনা</td>
+<td>লক্ষ্য ঠিক করা + কীভাবে লক্ষ্য অর্জন করবে তা ঠিক করা</td>
+</tr>
+<tr>
+<td>Organizing</td>
+<td>সংগঠিত করা</td>
+<td>কাজ ভাগ করা + দায়িত্ব দেওয়া + organizational structure তৈরি করা</td>
+</tr>
+<tr>
+<td>Staffing</td>
+<td>কর্মী নিয়োগ</td>
+<td>সঠিক কাজের জন্য সঠিক মানুষ নিয়োগ (right people for the right jobs)</td>
+</tr>
+<tr>
+<td>Coordinating / Directing</td>
+<td>সমন্বয় করা / নির্দেশনা দেওয়া</td>
+<td>সবাইকে এক লক্ষ্যে চালানো, গাইড ও লিড করা</td>
+</tr>
+<tr>
+<td>Controlling</td>
+<td>নিয়ন্ত্রণ করা</td>
+<td>standard ঠিক করে কাজ মাপা ও ভুল সংশোধন করা</td>
+</tr>
+</tbody>
+</table></div>
+<h2>১. Planning (পরিকল্পনা)</h2>
+<blockquote>
+<p>The planning function of management controls all the planning that allows the organization to run smoothly. Planning involves <strong>defining a goal</strong> and <strong>determining the most effective course of action</strong> needed to reach that goal. Typically, <strong>planning involves flexibility</strong>, as the planner must coordinate with all levels of management and leadership in the organization. Planning also involves <strong>knowledge of the company&rsquo;s resources and the future objectives</strong> of the business.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> আগে ঠিক করা আমি কোথায় যেতে চাই (goal) এবং সেখানে পৌঁছানোর সেরা পথ কোনটি।</p>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব ঠিক করলেন, &ldquo;আগামী ১ বছরে ২০টি গরু নিয়ে দৈনিক ১০০ লিটার দুধ উৎপাদন করব&rdquo; (goal) এবং কীভাবে করবেন (কত টাকা লাগবে, কোথা থেকে গরু কিনবেন) তাও ঠিক করলেন।</p>
+<p><strong>Planning = Goal ঠিক করা + কীভাবে অর্জন করব তা ঠিক করা।</strong></p>
+<h2>২. Organizing (সংগঠিত করা)</h2>
+<blockquote>
+<p>The organizing function controls the <strong>overall structure of the company</strong>. The organizational structure is the <strong>foundation of a company</strong>; without this structure, the day-to-day operation of the business becomes difficult and unsuccessful. Organizing involves <strong>designating tasks and responsibilities to employees</strong> with the specific skill sets needed to complete the tasks. Organizing also involves <strong>developing the organizational structure and chain of command</strong> within the company.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> কে কী কাজ করবে, কে কার কাছে রিপোর্ট করবে, তা ঠিক করা।</p>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব ঠিক করলেন: একজন গরু দেখাশোনা করবে, একজন দুধ দোহন করবে, একজন বিক্রি দেখবে, আর সবাই ম্যানেজারের কাছে রিপোর্ট করবে।</p>
+<p><strong>Organizing = কাজ ভাগ করা + দায়িত্ব দেওয়া + organizational structure তৈরি করা।</strong></p>
+<h2>৩. Staffing (কর্মী নিয়োগ)</h2>
+<blockquote>
+<p>The staffing function controls all <strong>recruitment and personnel needs</strong> of the organization. The <strong>main purpose of staffing is to hire the right people for the right jobs</strong> to achieve the objectives of the organization. Staffing involves more than just recruitment; staffing also encompasses <strong>training and development, performance appraisals, promotions and transfers</strong>. Without the staffing function, the business would fail because the business would not be properly staffed to meet its goals.</p>
+</blockquote>
+<p><strong><span class="star">★</span> সম্ভাব্য প্রশ্ন (তোমার স্লাইডেই লেখা):</strong> <em>What is the main purpose of staffing?</em></p>
+<p><strong>উত্তর:</strong> The main purpose of staffing is to hire the right people for the right jobs.</p>
+<p><strong>উদাহরণ:</strong> দুধ দোহনের জন্য অভিজ্ঞ লোক, হিসাবের জন্য হিসাব জানা লোক নিয়োগ করা, তারপর তাদের প্রশিক্ষণ দেওয়া।</p>
+<h2>৪. Coordinating / Directing (সমন্বয় করা / নির্দেশনা দেওয়া)</h2>
+<blockquote>
+<p>The coordinating function of leadership controls all the organizing, planning and staffing activities of the company and ensures all activities <strong>function together for the good of the organization</strong>. Coordinating typically takes place in meetings and other planning sessions with the department heads of the company to ensure all departments are on the same page in terms of objectives and goals. Coordinating involves <strong>communication, supervision and direction</strong> by management.</p>
+<p><strong>Communication, leadership and supervision and last but not least motivation</strong> are the elements that come under the function of management which is directing. Directing is nothing but <strong>guiding and leading the people in an organization</strong>. It is not just giving instructions by a superior to the sub-ordinates but also is a process of <strong>supervising, guiding and motivating</strong> the latter to achieve the organizational goals. It is a complex function of management that ensures the employees work <strong>effectively and efficiently</strong>.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> Coordinating = সব বিভাগকে এক সুরে বাঁধা। Directing = মানুষকে পথ দেখানো, অনুপ্রাণিত করা।</p>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব সাপ্তাহিক মিটিংয়ে সব বিভাগের প্রধানকে ডেকে লক্ষ্য বুঝিয়ে দেন (coordinating) এবং নিজে কাজ তদারকি করে কর্মীদের উৎসাহ দেন (directing)।</p>
+<p><strong>Directing এর ৪টি উপাদান:</strong> Communication, Leadership, Supervision, Motivation।</p>
+<h2>৫. Controlling (নিয়ন্ত্রণ করা)</h2>
+<blockquote>
+<p>The controlling function of management is useful for ensuring <strong>all other functions of the organization are in place and are operating successfully</strong>. Controlling involves <strong>establishing performance standards and monitoring the output of employees</strong> to ensure each employee&rsquo;s performance meets those standards. The controlling process often leads to the identification of situations and problems that need to be addressed by creating new performance standards. The level of performance affects the success of all aspects of the organization.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> যা ঠিক করা হয়েছিল, কাজ সেভাবে হচ্ছে কি না তা মেপে দেখা এবং গরমিল হলে ঠিক করা।</p>
+<p><strong>উদাহরণ:</strong> লক্ষ্য ছিল দৈনিক ১০০ লিটার দুধ। যদি মাত্র ৭০ লিটার হয়, রহিম সাহেব কারণ খুঁজে ব্যবস্থা নেন। এটাই controlling।</p>
+<hr />
+<h1 id="c2">অধ্যায় ২: Planning in Management (ব্যবস্থাপনায় পরিকল্পনা)</h1>
+<p><strong>বিষয়সূচি:</strong> ১. What is Planning? ২. Advantages ৩. Limitations ৪. Steps in the Planning Process</p>
+<h2>১. What is Planning? <span class="star">★</span> (Definition + Example)</h2>
+<blockquote>
+<p>Planning is the <strong>primary function of management</strong> and occupies the <strong>first position</strong> in the management process. It is the <strong>starting point</strong> of the whole management process as other management functions are related to the planning function.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> পরিকল্পনা ব্যবস্থাপনার প্রাথমিক কাজ। এটি প্রথম ধাপ, কারণ অন্য সব ফাংশন পরিকল্পনার সাথে সম্পর্কিত।</p>
+<blockquote>
+<p>Planning is <strong>deciding in advance what to do and how to do it</strong>. Before doing something, the manager must formulate an idea of how to work on a particular task. Thus, planning is closely connected with <strong>creativity and innovation</strong>. It involves <strong>setting objectives and developing appropriate courses of action</strong> to achieve these objectives.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> কাজ শুরুর আগেই ঠিক করা কী করব ও কীভাবে করব। এটি সৃজনশীলতা ও নতুনত্বের সাথে যুক্ত। এতে লক্ষ্য নির্ধারণ ও সেই লক্ষ্যে পৌঁছানোর উপযুক্ত পথ তৈরি করা হয়।</p>
+<h3>বিভিন্ন লেখকের সংজ্ঞা (Definitions by Authors) <span class="star">★</span></h3>
+<p><strong>১. Koontz and O&rsquo;Donnell:</strong></p>
+<blockquote>
+<p>&ldquo;Planning is deciding in advance <strong>what to do, how to do it, when to do it, and who is to do it</strong>. Planning bridges the gap between where we are and where we want to go. It makes it possible for things to occur which would not otherwise happen.&rdquo;</p>
+</blockquote>
+<p><strong>মনে রাখো:</strong> What, How, When, Who + &ldquo;Planning bridges the gap&rdquo; (এই লাইনটি আলাদাভাবেও আসতে পারে)।</p>
+<p><strong>২. George R. Terry:</strong></p>
+<blockquote>
+<p>&ldquo;Planning is the <strong>selecting and relating of facts</strong> and the making and using of <strong>assumptions regarding the future</strong> in the visualization and formulation of purposed activities believed necessary to achieve desired results.&rdquo;</p>
+</blockquote>
+<p><strong>মনে রাখো:</strong> Facts + Assumptions about the future।</p>
+<p><strong>৩. Philip Kotler (স্লাইডে highlighted <span class="star">★</span>):</strong></p>
+<blockquote>
+<p>&ldquo;Planning is <strong>deciding in the present what to do in the future</strong>. It is the process whereby companies <strong>reconcile their resources with their objectives and opportunities</strong>.&rdquo;</p>
+</blockquote>
+<p><strong>মনে রাখো:</strong> বর্তমানে বসে ভবিষ্যতের সিদ্ধান্ত + resource ও objective মেলানো।</p>
+<p><strong>উদাহরণ (Def + eg):</strong> ধান চাষি বর্ষার আগেই ঠিক করে নেন কোন জমিতে কোন ধান, কত বীজ, কত সার ও কখন রোপণ। এটাই planning।</p>
+<h2>২. Advantages of Planning (পরিকল্পনার সুবিধা) <span class="star">★</span></h2>
+<p>সুবিধাগুলো (১১টি):</p>
+<ol>
+<li><strong>Facilitates quick achievement of objectives</strong>: দ্রুত লক্ষ্যে পৌঁছানো যায়</li>
+<li><strong>Brings unity of purpose and direction</strong>: সবার উদ্দেশ্য ও দিক এক হয়</li>
+<li><strong>Ensures full utilization of resources</strong>: সম্পদের পূর্ণ ব্যবহার হয়</li>
+<li><strong>Avoids inconsistency in efforts</strong>: প্রচেষ্টায় অসংগতি এড়ানো যায়</li>
+<li><strong>Raises competitive capacity/strength</strong>: প্রতিযোগিতার সক্ষমতা বাড়ে</li>
+<li><strong>Promotes managerial efficiency</strong>: ম্যানেজারের দক্ষতা বাড়ে</li>
+<li><strong>Avoids hasty decisions and actions</strong>: তাড়াহুড়োর সিদ্ধান্ত এড়ানো যায়</li>
+<li><strong>Ensures effective control of the organization</strong>: কার্যকর নিয়ন্ত্রণ নিশ্চিত হয়</li>
+<li><strong>Acts as insurance against future uncertainties</strong>: ভবিষ্যৎ অনিশ্চয়তার বিরুদ্ধে বীমার মতো কাজ করে</li>
+<li><strong>Facilitates other managerial functions</strong>: অন্য ফাংশনকে সহজ করে</li>
+<li><strong>Improves motivation</strong>: কর্মীদের উৎসাহ বাড়ে</li>
+</ol>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব আগেই পরিকল্পনা করেছিলেন বলে বন্যায় গরুর খাবারের সংকটেও তাঁর বিকল্প ব্যবস্থা তৈরি ছিল (insurance against uncertainties)।</p>
+<h2>৩. Limitations of Planning (পরিকল্পনার সীমাবদ্ধতা) <span class="star">★</span></h2>
+<p>সীমাবদ্ধতাগুলো (১১টি):</p>
+<ol>
+<li><strong>Time-consuming and costly</strong>: সময় ও খরচ বেশি লাগে</li>
+<li><strong>Ineffective due to environmental changes</strong>: পরিবেশ বদলে গেলে কাজ করে না</li>
+<li><strong>Dangers of unreliable data</strong>: ভুল তথ্য থাকলে বিপদ</li>
+<li><strong>Encroachment on individual freedom and initiative</strong>: ব্যক্তির স্বাধীনতা ও উদ্যোগে বাধা</li>
+<li><strong>Delays actions</strong>: কাজ শুরু করতে দেরি হয়</li>
+<li><strong>Unsuitable for small firms</strong>: ছোট প্রতিষ্ঠানের জন্য উপযুক্ত নয়</li>
+<li><strong>Limited practical value</strong>: বাস্তব মূল্য সীমিত</li>
+<li><strong>No guarantee of expected results</strong>: প্রত্যাশিত ফলের নিশ্চয়তা নেই</li>
+<li><strong>Generates frustration</strong>: হতাশা তৈরি করে</li>
+<li><strong>Involves huge paperwork</strong>: প্রচুর কাগজপত্র লাগে</li>
+<li><strong>Danger of overdoing</strong>: অতিরিক্ত পরিকল্পনার ঝুঁকি</li>
+</ol>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব ১ বছরের পরিকল্পনা করলেন, কিন্তু হঠাৎ দুধের দাম অর্ধেক হয়ে গেল। পুরনো পরিকল্পনা আর কাজ করল না (ineffective due to environmental changes)।</p>
+<p><strong>মনে রাখার কৌশল (Advantages vs Limitations):</strong> Advantages = লক্ষ্য, ঐক্য, সম্পদ, সতর্কতা। Limitations = সময়, খরচ, পরিবর্তন, ভুল তথ্য।</p>
+<h2>৪. Steps in the Planning Process (পরিকল্পনার ধাপ) <span class="star">★</span> (১০টি ধাপ)</h2>
+<blockquote>
+<p>Planning is a lengthy process which moves gradually and step by step approach is usually adopted. These steps are like <strong>stations in the journey</strong> of the planning process.</p>
+</blockquote>
+<p><strong>ধাপ ১. Classifying the problems (সমস্যা চিহ্নিত করা):</strong> পরিকল্পনা শুরু হয় ব্যবসার সমস্যা বা সুযোগ পরিষ্কারভাবে বোঝা ও শ্রেণিবদ্ধ করা দিয়ে। ডাক্তার যেমন আগে রোগ নির্ণয় করেন, তেমনি। <em>উদাহরণ:</em> গ্রামে দুধের চাহিদা বেশি কিন্তু সরবরাহ কম, এটি একটি সুযোগ।</p>
+<p><strong>ধাপ ২. Determining the objectives (উদ্দেশ্য নির্ধারণ):</strong> পরিষ্কারভাবে লক্ষ্য ঠিক করা। লক্ষ্য পরিকল্পনার <strong>স্তম্ভ (pillars)</strong>। লাভ, বিক্রি, উৎপাদন বা বাজারে সুনাম হিসেবে হতে পারে; পরিমাণগত (quantitative) বা গুণগত (qualitative) হতে পারে। <em>উদাহরণ:</em> দৈনিক ১০০ লিটার দুধ উৎপাদন।</p>
+<p><strong>ধাপ ৩. Collecting complete information and data (তথ্য সংগ্রহ):</strong> সমস্যা সম্পর্কিত তথ্য <strong>অভ্যন্তরীণ (internal)</strong> ও <strong>বাহ্যিক (external)</strong> উৎস থেকে সংগ্রহ করা। নির্ভরযোগ্য, হালনাগাদ ও পর্যাপ্ত তথ্য পরিকল্পনাকে ফলপ্রসূ করে। <em>উদাহরণ:</em> গরুর দাম, খাদ্যের দাম, এলাকার দুধের বাজারদর জানা।</p>
+<p><strong>ধাপ ৪. Analyzing and classifying the information (তথ্য বিশ্লেষণ ও শ্রেণিবিন্যাস):</strong> সংগৃহীত তথ্য বিশ্লেষণ করে সিদ্ধান্তে পৌঁছানো। অপ্রয়োজনীয় তথ্য বাদ দেওয়া হয়।</p>
+<p><strong>ধাপ ৫. Establishing planning premises (পরিকল্পনার ভিত্তি/অনুমান স্থাপন):</strong> ভবিষ্যৎ ব্যবসায়িক পরিস্থিতি সম্পর্কে অনুমান ও পূর্বাভাস। এটি পরিকল্পনার পটভূমি। অনিশ্চয়তা কমায়। Premises ৩ প্রকার:</p>
+<ul>
+<li><strong>(a) Controllable premises</strong>: নিয়ন্ত্রণযোগ্য (যেমন নিজের ফার্মের উৎপাদন সিদ্ধান্ত)</li>
+<li><strong>(b) Semi-controllable premises</strong>: আংশিক নিয়ন্ত্রণযোগ্য (যেমন বাজারে নিজের অংশ)</li>
+<li><strong>(c) Uncontrollable premises</strong>: নিয়ন্ত্রণ-বহির্ভূত (যেমন আবহাওয়া, সরকারি নীতি)</li>
+</ul>
+<p><strong>ধাপ ৬. Determining alternative plans (বিকল্প পরিকল্পনা):</strong> বিভিন্ন পরিস্থিতির জন্য বিকল্প পরিকল্পনা তৈরি রাখা। সেরাটি কাজে লাগানো হয়। একটি পরিকল্পনা সব পরিস্থিতিতে যথেষ্ট নয়, তাই এটি জরুরি অবস্থার <strong>stand-by arrangement</strong>। <em>উদাহরণ:</em> সবুজ ঘাস না পেলে বিকল্প হিসেবে সাইলেজ/খড়ের ব্যবস্থা।</p>
+<p><strong>ধাপ ৭. Selecting operating plans and preparing derivative plans (মূল পরিকল্পনা বাছাই ও সহায়ক পরিকল্পনা তৈরি):</strong> বিকল্পগুলো থেকে সেরা পরিকল্পনা নির্বাচন (operating plan)। তারপর বিভিন্ন বিভাগের জন্য <strong>derivative plans</strong> (মূল পরিকল্পনার উপ-অংশ) তৈরি। <em>উদাহরণ:</em> মূল পরিকল্পনা: ২০টি গরুর খামার। সহায়ক পরিকল্পনা: খাদ্য, চিকিৎসা, বিপণন আলাদা আলাদা।</p>
+<p><strong>ধাপ ৮. Arranging timing and sequence of operations (সময় ও ক্রম নির্ধারণ):</strong> প্রতিটি কাজের শুরু ও শেষের সময় (timing) এবং কাজের ক্রম (sequence) ঠিক করা। এতে বিভাগগুলোর মধ্যে সমন্বয় আসে।</p>
+<p><strong>ধাপ ৯. Securing the participation of employees (কর্মীদের অংশগ্রহণ নিশ্চিত করা):</strong> পরিকল্পনায় সবার স্বেচ্ছায় অংশগ্রহণ দরকার। তাই আগে থেকে কর্মীদের জানানো এবং পরিকল্পনা প্রক্রিয়ায় যুক্ত করা।</p>
+<p><strong>ধাপ ১০. Follow-up of the proposed plan (ফলো-আপ):</strong> নিয়মিত পর্যালোচনা করে প্রকৃত অগ্রগতি ও ত্রুটি বোঝা এবং প্রয়োজনে সংশোধন করা।</p>
+<p><strong>মনে রাখার কৌশল (১০ ধাপের ক্রম):</strong> Problem → Objective → Information collect → Analyze → Premises → Alternatives → Select plan → Timing → Employees → Follow-up</p>
+<p><strong>ছোট করে মনে রাখতে:</strong> <em>&ldquo;সমস্যা, লক্ষ্য, তথ্য, বিশ্লেষণ, ধারণা, বিকল্প, বাছাই, সময়, কর্মী, ফলো-আপ&rdquo;</em></p>
+<hr />
+<h1 id="c3">অধ্যায় ৩: Organizing Function of Management (সংগঠন কার্য)</h1>
+<p><strong>বিষয়সূচি:</strong> ১. What is Organizing? ২. Nature of Organizing ৩. Steps of Organizing ৪. Principles of Organizing ৫. Organization Structure ৬. Classification of Organizations</p>
+<h2>১. What is Organizing? <span class="star">★</span> (Definition)</h2>
+<blockquote>
+<p>Organizing involves the <strong>grouping of activities</strong> necessary to accomplish goals and plans, the <strong>assignment of these activities to appropriate departments</strong>, and the provision of <strong>authority, delegation, and coordination</strong>.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> লক্ষ্য অর্জনের জন্য প্রয়োজনীয় কাজগুলোকে দলে ভাগ করা, সেই কাজগুলো উপযুক্ত বিভাগকে দেওয়া, এবং কর্তৃত্ব (authority), দায়িত্ব অর্পণ (delegation) ও সমন্বয় (coordination) নিশ্চিত করা।</p>
+<p><strong>মূল শব্দ মনে রাখো:</strong> Grouping → Assignment → Authority → Delegation → Coordination</p>
+<p><strong>উদাহরণ:</strong> রহিম সাহেবের ডেইরি ফার্মে কাজ ভাগ হলো: গো-পালন বিভাগ, দুধ প্রক্রিয়াজাত বিভাগ, বিক্রয় বিভাগ। প্রতিটি বিভাগের একজন প্রধান থাকলেন যিনি রহিম সাহেবের কাছে রিপোর্ট করেন।</p>
+<h2>২. Nature of Organizing <span class="star">★</span> (৩/৪ মার্কসের প্রশ্ন, মোট ৮টি বৈশিষ্ট্য)</h2>
+<blockquote>
+<p>From the study of the various definitions given by different management experts, we get the following information about the characteristics or nature of an organization.</p>
+</blockquote>
+<p><strong>a) Division of work (কাজের বিভাজন) ✓</strong></p>
+<blockquote>
+<p>Division of work is the basis of an organization. In other words, there can be no organization without a division of work.</p>
+</blockquote>
+<p>পুরো ব্যবসার কাজ অনেক বিভাগে ভাগ হয়, প্রতিটি বিভাগের কাজ আবার উপ-কাজে ভাগ হয়। একই কাজ বারবার করতে করতে একজন মানুষ সেই কাজে <strong>বিশেষজ্ঞ (expert)</strong> হয়ে ওঠে। <em>উদাহরণ:</em> একজন শুধু দুধ দোহন করে, আরেকজন শুধু প্যাকেজিং করে; দুজনই নিজের কাজে দক্ষ হয়ে যায়।</p>
+<p><strong>b) Coordination (সমন্বয়)</strong> সবাইকে আলাদা কাজ দেওয়া হলেও সবার লক্ষ্য একটাই, প্রতিষ্ঠানের উদ্দেশ্য অর্জন। একজনের কাজ যেখানে শেষ হয়, আরেকজনের কাজ সেখান থেকে শুরু হয়। তাই একজনের কাজ অসম্পূর্ণ থাকলে সবার কাজ ক্ষতিগ্রস্ত হয়। <em>উদাহরণ:</em> দোহনকারী দুধ না দিলে প্যাকেজিং বিভাগ বসে থাকবে।</p>
+<p><strong>c) Plurality of persons (একাধিক ব্যক্তি)</strong> An organization is a group of many persons who assemble to fulfil a common purpose. A single individual cannot create an organization. <em>বাংলায়:</em> সংগঠন মানে অনেক মানুষ একই উদ্দেশ্যে একত্র হওয়া। একজন মানুষ দিয়ে সংগঠন হয় না।</p>
+<p><strong>d) Common objectives (অভিন্ন লক্ষ্য)</strong> There are various parts of an organization with different functions to perform, but all move in the direction of achieving a general objective. <em>বাংলায়:</em> বিভাগগুলোর কাজ আলাদা, কিন্তু সবাই একই সাধারণ লক্ষ্যের দিকে এগোয়।</p>
+<p><strong>e) Well-defined authority and responsibility (সুস্পষ্ট কর্তৃত্ব ও দায়িত্ব) ✓</strong> In an organization, a chain is established between different posts right from the top to the bottom. It is clearly specified as to what will be the authority and responsibility of every post. <em>বাংলায়:</em> উপর থেকে নিচ পর্যন্ত একটি শৃঙ্খল তৈরি হয়। প্রতিটি পদের ক্ষমতা (authority) ও দায়িত্ব (responsibility) স্পষ্ট থাকে; কাজ ভালো না হলে কে দায়ী হবে তাও ঠিক করা থাকে।</p>
+<p><strong>f) Structure of relationships (সম্পর্কের কাঠামো)</strong> কে ঊর্ধ্বতন (superior) আর কে অধস্তন (subordinate) তা ঠিক করা থাকে। সর্বোচ্চ পদে যিনি আছেন তাঁর কোনো ঊর্ধ্বতন নেই, আর সর্বনিম্ন পদে যিনি আছেন তাঁর কোনো অধস্তন নেই। মাঝের সবাই কারো না কারো ঊর্ধ্বতন এবং কারো না কারো অধস্তন।</p>
+<p><strong>g) Machine of management (ব্যবস্থাপনার যন্ত্র) ✓</strong> An organization is considered to be a machine of management because the efficiency of all the functions depends on an effective organization. <em>বাংলায়:</em> সংগঠন একটি মেশিনের মতো। মেশিনের কোনো অংশ খারাপ হলে পুরো মেশিন অচল হয়। তেমনি কাজ ঠিকমতো ভাগ না হলে বা পদ ঠিকমতো তৈরি না হলে পুরো ব্যবস্থাপনা ভেঙে পড়ে।</p>
+<p><strong>h) Universal process (সার্বজনীন প্রক্রিয়া)</strong> The organization is needed both in business and non-business organizations. Wherever two or more people work jointly, the organization has the quality of universality. It is also a dynamic process. <em>বাংলায়:</em> ব্যবসা ও অব্যবসায়ী (স্কুল, হাসপাতাল, ক্লাব) সব জায়গায় সংগঠন লাগে। এটি গতিশীল, প্রয়োজন অনুযায়ী বদলায়। যেমন: নতুন পদ তৈরি বা বাতিল করা।</p>
+<p><strong>মনে রাখার কৌশল (৮টি):</strong> <strong>D-C-P-C-A-S-M-U</strong> → Division, Coordination, Plurality, Common objectives, Authority &amp; responsibility, Structure of relationships, Machine, Universal</p>
+<h2>৩. Steps of Organizing <span class="star">★</span> (সংগঠনের ধাপ, ৪টি)</h2>
+<blockquote>
+<p>A manager performs the organizing function with the help of the following steps:</p>
+</blockquote>
+<p><strong>ধাপ ১. Identification of activities (কাজ চিহ্নিত করা):</strong> প্রতিষ্ঠানে যেসব কাজ করতে হবে সেগুলো আগে চিহ্নিত করতে হয়। যেমন: হিসাব তৈরি, বিক্রয়, রেকর্ড রাখা, quality control, inventory control। এরপর কাজগুলো ইউনিটে ভাগ ও শ্রেণিবদ্ধ করা হয়। <em>উদাহরণ:</em> ডেইরি ফার্মে দুধ দোহন, খাদ্য সরবরাহ, বিক্রি, হিসাব।</p>
+<p><strong>ধাপ ২. Departmentally organizing the activities (বিভাগ অনুযায়ী সাজানো):</strong> ম্যানেজার একই ধরনের কাজগুলো একত্র করে ইউনিট বা বিভাগ তৈরি করেন। পুরো প্রতিষ্ঠানকে স্বাধীন ইউনিট ও বিভাগে ভাগ করার এই প্রক্রিয়াকে বলে <strong>departmentalization</strong>।</p>
+<p><strong>ধাপ ৩. Classifying the authority (কর্তৃত্ব শ্রেণিবদ্ধ করা):</strong> বিভাগ তৈরির পর ম্যানেজারদের ক্ষমতা ও তার সীমা ঠিক করা হয়। ম্যানেজারিয়াল পদকে র‍্যাঙ্ক দেওয়ার এই কাজকে বলে <strong>hierarchy</strong>।</p>
+<ul>
+<li><strong>Top management:</strong> policy তৈরি করে</li>
+<li><strong>Middle-level management:</strong> বিভাগ তদারকি (departmental supervision) করে</li>
+<li><strong>Lower-level management:</strong> ফোরম্যানদের তদারকি (supervision of foremen) করে</li>
+</ul>
+<p>কর্তৃত্ব পরিষ্কার থাকলে সময়, টাকা ও পরিশ্রমের অপচয় কমে, কাজের পুনরাবৃত্তি বা overlapping এড়ানো যায়, এবং কাজ সুষ্ঠুভাবে চলে।</p>
+<p><strong>ধাপ ৪. Coordination between authority and responsibility (কর্তৃত্ব ও দায়িত্বের সমন্বয়):</strong> বিভিন্ন গ্রুপের মধ্যে সম্পর্ক তৈরি হয় যাতে লক্ষ্য অর্জনে মসৃণ যোগাযোগ হয়। প্রত্যেক ব্যক্তি জানেন তাঁর authority কী, কার কাছ থেকে নির্দেশ নেবেন, কার কাছে জবাবদিহি করবেন এবং কার কাছে রিপোর্ট করবেন। একটি পরিষ্কার organizational structure আঁকা হয় এবং সবাইকে জানানো হয়।</p>
+<p><strong>মনে রাখার কৌশল:</strong> Identify → Departments → Authority classify → Authority + Responsibility coordinate</p>
+<h2>৪. Principles of Organizing <span class="star">★</span> (must, ৫টি নীতি)</h2>
+<blockquote>
+<p>The organizing process can be done efficiently if the managers have certain guidelines so that they can make decisions and can act.</p>
+</blockquote>
+<p><strong>a) Principle of specialization / division of work (বিশেষায়ণ / কাজের বিভাজন নীতি)</strong></p>
+<blockquote>
+<p>According to the principle, the whole work of the concern should be divided amongst the subordinates based on qualifications, abilities, and skills. It is through the division of work that specialization can be achieved, which results in an effective organization.</p>
+</blockquote>
+<p><em>সহজে:</em> যোগ্যতা ও দক্ষতা অনুযায়ী কাজ ভাগ করলে বিশেষায়ণ আসে এবং সংগঠন কার্যকর হয়। <em>উদাহরণ:</em> ভেটেরিনারি জানা লোককে গরুর চিকিৎসার কাজ, হিসাব জানা লোককে ক্যাশের কাজ।</p>
+<p><strong>b) Principle of functional definition / authority and responsibility (কার্যগত সংজ্ঞা নীতি) ✓</strong></p>
+<blockquote>
+<p>According to this principle, all the functions in concern should be completely and clearly defined to the managers and subordinates. This can be done by clearly defining the duties, responsibilities, authority, and relationships of people towards each other.</p>
+</blockquote>
+<p><em>সহজে:</em> কার কী কাজ, দায়িত্ব, ক্ষমতা ও কার সাথে সম্পর্ক, সবকিছু পরিষ্কার করে বলে দেওয়া।</p>
+<p><strong>c) Principle of span of control / supervision (নিয়ন্ত্রণের পরিধি নীতি) ✓✓</strong></p>
+<blockquote>
+<p>According to this principle, a span of control is a span of supervision which depicts the number of employees that can be handled and controlled effectively by a single manager. According to this principle, how many employees a manager can handle should be decided. This decision can be taken by choosing either a wide or narrow span.</p>
+</blockquote>
+<p>Span of control দুই ধরনের (Classification <span class="star">★</span>):</p>
+<ul>
+<li><strong>Wide span of control:</strong> একজন ম্যানেজার একসাথে অনেক অধস্তন কার্যকরভাবে সামলাতে পারেন। (যেমন: একজন ম্যানেজারের নিচে ২০ জন কর্মী)</li>
+<li><strong>Narrow span of control:</strong> কাজ ও কর্তৃত্ব অনেক অধস্তনের মধ্যে ভাগ থাকে; ম্যানেজার খুব বড় দল তদারকি করেন না। (যেমন: একজন ম্যানেজারের নিচে ৩-৪ জন কর্মী)</li>
+</ul>
+<p><strong>d) Principle of scalar chain (স্কেলার চেইন নীতি) ✓</strong></p>
+<blockquote>
+<p>A scalar chain is a chain of command or authority which flows from top to bottom. With a chain of authority available, wastage of resources is minimized, communication is affected, overlapping of work is avoided, and easy organization takes place.</p>
+</blockquote>
+<p><em>সহজে:</em> উপর থেকে নিচে কর্তৃত্বের ধারাবাহিক শৃঙ্খল। এতে অপচয় কমে, যোগাযোগ স্পষ্ট হয়, কাজের overlapping এড়ানো যায়।</p>
+<p><strong>e) Principle of unity of command (আদেশের ঐক্য নীতি) <span class="star">★</span> (দাগ দেওয়া)</strong></p>
+<blockquote>
+<p>It implies a one subordinate-one superior relationship. Every subordinate is answerable and accountable to one boss at one time. This helps in avoiding communication gaps; thus, prompt feedback and responses are ensured in an organization. Unity of command also helps in the proper utilization of resources, that is, physical and financial resources, which helps in easy coordination and, therefore, effective organization.</p>
+</blockquote>
+<p><em>সহজে:</em> একজন অধস্তন, একজন বস। একই সময়ে একজনের কাছেই জবাবদিহি। <em>উদাহরণ:</em> দুধ দোহনকারী শুধু দোহন সুপারভাইজারের কাছ থেকে নির্দেশ নেবে, দুজন বসের দুই রকম নির্দেশে বিভ্রান্ত হবে না।</p>
+<p><strong>Figure: Authority Flows from Top to Bottom ✓ (স্কেলার চেইনের চিত্র)</strong></p>
+<p>Managing Director → Marketing Manager → Sales / Media Manager → Salesmen</p>
+<blockquote>
+<p>According to the above diagram, the Managing Director has the highest level of authority. This authority is shared by the Marketing Manager, who shares his authority with the Sales Manager. From this chain of hierarchy, the official chain of communication becomes clear, which is helpful in the achievement of results and which provides stability to a concern. This scalar chain of command always flows from top to bottom, and it defines the authority positions of different managers at different levels.</p>
+</blockquote>
+<p><strong>৫টি নীতির মনে রাখার কৌশল:</strong> <strong>S-F-S-S-U</strong> → Specialization, Functional definition, Span of control, Scalar chain, Unity of command</p>
+<h2>৫. Organization Structure (সাংগঠনিক কাঠামো)</h2>
+<blockquote>
+<p>An organization structure shows the <strong>authority and responsibility relationships</strong> between the various positions in the organization by showing <strong>who reports to whom</strong>. It is an <strong>established pattern of relationships</strong> among the components of the organization.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> সংগঠনের বিভিন্ন পদের মধ্যে কে কার কাছে রিপোর্ট করবে এবং কার কী ক্ষমতা ও দায়িত্ব, তা দেখানোই কাঠামো।</p>
+<h3>Significance of organization structure (কাঠামোর গুরুত্ব) <span class="star">★</span></h3>
+<ol>
+<li>A properly designed organization can help improve <strong>teamwork and productivity</strong> by providing a framework within which people can work together most effectively. (টিমওয়ার্ক ও উৎপাদনশীলতা বাড়ায়)</li>
+<li>Organizational structure determines the <strong>location of decision-making</strong> in the organization. (সিদ্ধান্ত কোথায় নেওয়া হবে তা ঠিক করে)</li>
+<li>Sound organization structure <strong>stimulates creative thinking and initiative</strong> among organizational members by providing well-defined patterns of authority. (সৃজনশীলতা ও উদ্যোগ বাড়ায়)</li>
+<li>A sound organizational structure <strong>facilitates the growth</strong> of an enterprise by increasing its capacity to handle an increased level of authority. (প্রতিষ্ঠানের বৃদ্ধিতে সাহায্য করে)</li>
+<li>Organizational structure provides a <strong>pattern of communication and coordination</strong>. (যোগাযোগ ও সমন্বয়ের ধারা দেয়)</li>
+<li>The organization structure helps a member to <strong>know what his role is and how it relates to other roles</strong>. (নিজের ভূমিকা ও অন্যের সাথে সম্পর্ক জানায়)</li>
+</ol>
+<h2>৬. Classification of Organizations <span class="star">★</span> (সংগঠনের শ্রেণিবিভাগ)</h2>
+<blockquote>
+<p>Organizations are classified based on relationships. There are <strong>two types</strong> of organizations formed based on relationships in an organization.</p>
+</blockquote>
+<p><strong>ধরন ২টি:</strong> (A) <strong>Formal organization</strong> (আনুষ্ঠানিক) এবং (B) <strong>Informal organization</strong> (অনানুষ্ঠানিক)</p>
+<h3>A. Formal organization (আনুষ্ঠানিক সংগঠন)</h3>
+<blockquote>
+<p>It is a system of <strong>consciously coordinated activities</strong> of two or more persons. It refers to the structure of well-defined jobs, each bearing a definite measure of authority, responsibility, and accountability. The essence of formal organization is that people are: <strong>(i) Able to communicate with each other; (ii) Willing to act; (iii) Share a purpose.</strong></p>
+</blockquote>
+<p><strong>বাংলায়:</strong> দুই বা ততোধিক ব্যক্তির সচেতনভাবে সমন্বিত কাজের ব্যবস্থা। এখানে প্রতিটি পদের সুনির্দিষ্ট ক্ষমতা, দায়িত্ব ও জবাবদিহি থাকে। <strong>সারকথা (৩টি):</strong> পরস্পর যোগাযোগে সক্ষম + কাজ করতে ইচ্ছুক + অভিন্ন উদ্দেশ্য। <em>উদাহরণ:</em> ডেইরি ফার্মের অফিসিয়াল পদ কাঠামো, ম্যানেজার-সুপারভাইজার-কর্মী।</p>
+<h3>B. Informal organization (অনানুষ্ঠানিক সংগঠন)</h3>
+<blockquote>
+<p>It refers to the relationship between people in the organization based on <strong>personal attitudes, emotions, prejudices, likes, dislikes</strong>, etc. An informal organization is an organization which is <strong>not established by any formal authority but arises from the personal and social relations</strong> of the people.</p>
+</blockquote>
+<p><strong>বাংলায়:</strong> ব্যক্তিগত মনোভাব, আবেগ, পছন্দ-অপছন্দের ভিত্তিতে গড়ে ওঠা সম্পর্ক। এটি কোনো আনুষ্ঠানিক কর্তৃপক্ষ তৈরি করে না, মানুষের ব্যক্তিগত ও সামাজিক সম্পর্ক থেকে আপনা-আপনি গড়ে ওঠে। <em>উদাহরণ:</em> ফার্মের কয়েকজন কর্মী একই গ্রামের হওয়ায় একসাথে চা খায় ও দুপুরে একসাথে বসে; এটি অফিসিয়াল কাঠামোয় নেই।</p>
+<h4>B.1 Characteristics of informal organization <span class="star">★</span> (বৈশিষ্ট্য)</h4>
+<ol>
+<li>It is not established by any formal authority. (কোনো আনুষ্ঠানিক কর্তৃপক্ষ তৈরি করে না)</li>
+<li>It is unplanned and arises spontaneously. (পরিকল্পনাহীন, আপনা-আপনি তৈরি)</li>
+<li>It reflects human relationships. (মানবিক সম্পর্কের প্রতিফলন)</li>
+<li>It arises from the personal and social relations among the people. The formation is a natural process, not based on rules, regulations, and procedures. (নিয়ম-কানুনের ওপর নির্ভর করে না)</li>
+<li>The inter-relations among the people <strong>cannot be shown in an organizational chart</strong>. (চার্টে দেখানো যায় না)</li>
+<li>People <strong>cut across formal channels of communication</strong> and communicate among themselves. (আনুষ্ঠানিক যোগাযোগের পথ এড়িয়ে নিজেরা কথা বলে)</li>
+<li><strong>Membership is voluntary.</strong> It arises spontaneously, not by deliberate or conscious efforts. (সদস্যপদ স্বেচ্ছায়)</li>
+<li>Membership can be <strong>overlapping</strong>, as a person may be a member of several informal groups. (একজন একাধিক গ্রুপের সদস্য হতে পারে)</li>
+<li>Based on <strong>common tastes, problems, languages, religions, cultures</strong>, etc. It is influenced by personal attitudes, emotions, whims, likes, and dislikes. (অভিন্ন রুচি, সমস্যা, ভাষা, ধর্ম, সংস্কৃতির ভিত্তিতে)</li>
+</ol>
+<h3>Differences between formal and informal organization <span class="star">★</span> (Table প্রশ্ন, ✓ দাগ দেওয়া)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Formal organization</th>
+<th>Informal organization</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Established with the explicit aim of achieving well-defined goals. (সুনির্দিষ্ট লক্ষ্য অর্জনের জন্য গঠিত)</td>
+<td>1. Built on its own. Its goals are ill-defined and intangible. (নিজে থেকে গড়ে ওঠে, লক্ষ্য অস্পষ্ট)</td>
+</tr>
+<tr>
+<td>2. Recognizes certain tasks that are to be carried out to achieve its goals. (নির্দিষ্ট কাজ থাকে)</td>
+<td>2. Does not have any well-defined tasks. (সুনির্দিষ্ট কাজ নেই)</td>
+</tr>
+<tr>
+<td>3. Roles and relationships of people are <strong>impersonally</strong> defined. (সম্পর্ক নৈর্ব্যক্তিক)</td>
+<td>3. Relationships among people are <strong>interpersonal</strong>. (সম্পর্ক ব্যক্তিগত)</td>
+</tr>
+<tr>
+<td>4. Much emphasis is placed on <strong>efficiency, discipline, conformity, consistency, and control</strong>. (দক্ষতা, শৃঙ্খলা, নিয়ম মানা, নিয়ন্ত্রণে জোর)</td>
+<td>4. Characterized by <strong>relative freedom, spontaneity, homeliness, and warmth</strong>. (আপেক্ষিক স্বাধীনতা, স্বতঃস্ফূর্ততা, আপন-আপন ভাব, উষ্ণতা)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সংক্ষেপে মনে রাখার কৌশল:</strong> Formal = Planned, Impersonal, Discipline। Informal = Spontaneous, Interpersonal, Warmth।</p>
+<hr />
+<h1 id="c4">অধ্যায় ৪: Directing Function of Management (নির্দেশনা কার্য)</h1>
+<p><strong>বিষয়সূচি:</strong> ১. What is Directing? ২. Features of Direction ৩. Benefits of Directing</p>
+<h2>১. What is Directing? <span class="star">★</span> (Def + eg)</h2>
+<blockquote>
+<p>Directing is said to be a process in which the managers <strong>instruct, guide and oversee the performance of the workers</strong> to achieve predetermined goals. Directing is said to be the <strong>heart of the management process</strong>. Planning, organising, and staffing have no importance if the direction function does not take place.</p>
+<p>Directing <strong>initiates action</strong>, and from here, actual work starts. Direction is said to consist of <strong>human factors</strong>. In simple words, it can be described as <strong>guiding workers in doing work</strong>. In the field of management, the direction is said to be all those activities which are designed to <strong>encourage subordinates to work effectively and efficiently</strong>.</p>
+<p>Therefore, directing is the function of <strong>guiding, inspiring, overseeing and instructing</strong> people towards the accomplishment of organisational goals.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> পরিকল্পনা, সংগঠন, নিয়োগ হয়ে গেলেও কাজ শুরু হয় directing থেকে। তাই এটি ব্যবস্থাপনার &ldquo;হৃদয়&rdquo;।</p>
+<p><strong>উদাহরণ:</strong> রহিম সাহেব সকালে কর্মীদের বুঝিয়ে দেন আজ কে কোন কাজ করবে, কাজ তদারকি করেন এবং ভালো কাজের জন্য উৎসাহ দেন।</p>
+<h2>২. Features of Direction ✓ (বৈশিষ্ট্য, ৬টি)</h2>
+<ol>
+<li><strong>Pervasive Function:</strong> Directing is required at all levels of the organisation. Every manager provides guidance and inspiration to their subordinates. (সব স্তরে দরকার)</li>
+<li><strong>Continuous Activity:</strong> Direction is continuous throughout the life of the organisation. (প্রতিষ্ঠানের পুরো জীবনে চলে)</li>
+<li><strong>Human Factor:</strong> Directing is related to subordinates, and therefore, it is related to the human factor. Since human factors are complex and behaviour is unpredictable, directional function becomes important. (মানুষ জটিল ও অপ্রত্যাশিত, তাই জরুরি)</li>
+<li><strong>Creative Activity:</strong> The direction function helps in converting plans into performance. Without this function, people become inactive and physical resources are meaningless. (পরিকল্পনাকে কাজে রূপ দেয়)</li>
+<li><strong>Executive Function:</strong> The direction function is carried out by all managers and executives at all levels; a subordinate receives instructions from their superior only. (অধস্তন শুধু নিজের ঊর্ধ্বতনের নির্দেশ পায়)</li>
+<li><strong>Delegate Function:</strong> Direction deals with human beings. Human behaviour is unpredictable by nature, and conditioning people&rsquo;s behaviour towards the goals of the enterprise is what the executive does in this function. Therefore, it is termed as having delicacy in it. (মানুষের আচরণ সামলানো সূক্ষ্ম কাজ)</li>
+</ol>
+<p><strong>মনে রাখার কৌশল:</strong> <strong>P-C-H-C-E-D</strong> → Pervasive, Continuous, Human, Creative, Executive, Delegate</p>
+<h2>৩. Benefits of Directing <span class="star">★</span> (100%, ৬টি সুবিধা)</h2>
+<blockquote>
+<p>Directing is the <strong>heart of the management process</strong> and is the central point around which accomplishment of goals takes place. A few philosophers call Direction the <strong>&ldquo;Life spark of an enterprise&rdquo;</strong>. It is also called an <strong>actuating function</strong> of management because it is through direction that the operation of an enterprise starts.</p>
+</blockquote>
+<ol>
+<li><strong>It initiates actions:</strong> Direction is the starting point of the work performance of subordinates. Plans can be implemented only once actual work starts. (কাজ শুরু করায়)</li>
+<li><strong>It integrates efforts:</strong> Through direction, superiors can guide, inspire and instruct subordinates. The efforts of every department can be related and integrated through persuasive leadership and effective communication. (সবার প্রচেষ্টা এক করে)</li>
+<li><strong>Means of motivation:</strong> A manager uses motivation, such as incentives or compensation (monetary or non-monetary), as a <strong>&ldquo;Morale booster&rdquo;</strong> to improve performance. (উৎসাহ ও মনোবল বাড়ায়)</li>
+<li><strong>It provides stability:</strong> Stability is important for long-term survival. Managers achieve it with four elements: <strong>judicious leadership, effective communication, strict supervision and efficient motivation</strong>. (স্থিতিশীলতা আনে)</li>
+<li><strong>Coping with the changes:</strong> Human beings resist change. Effective communication helps the manager explain the nature of changes clearly to subordinates. <em>উদাহরণ:</em> হাতে-টানা তাঁত থেকে পাওয়ার লুমে গেলে কর্মীরা বাধা দেয়; ম্যানেজার বোঝান যে উৎপাদন ও মুনাফা বাড়লে তাদের বেতনও বাড়বে। (পরিবর্তন মানতে সাহায্য করে)</li>
+<li><strong>Efficient utilisation of resources:</strong> Direction clarifies each subordinate&rsquo;s role, so wastage, duplication of efforts and overlapping are avoided. It helps maximum use of <strong>men, machines, materials and money</strong>, reducing costs and increasing profits. (সম্পদের দক্ষ ব্যবহার)</li>
+</ol>
+<p><strong>ডেইরি ফার্ম উদাহরণ:</strong> নতুন মেশিনে দুধ দোহন চালু হলে কর্মীরা ভয় পায়। রহিম সাহেব বুঝিয়ে বলেন, এতে দুধ বেশি হবে, লাভ বাড়বে, বেতনও বাড়বে (coping with changes)।</p>
+<p><strong>মনে রাখার কৌশল (৬টি):</strong> Initiates, Integrates, Motivation, Stability, Changes, Resources</p>
+<h2>উপসংহার (Conclusion)</h2>
+<blockquote>
+<p>Direction is the <strong>heart of the management process</strong>. The heart pumps blood to all parts of the body, which makes the parts function. Similarly, direction helps subordinates perform to the best of their abilities in a healthy environment. According to <strong>Earnest Dale</strong>, <strong>&ldquo;Directing is what has to be done and in what manner through dictating the procedures and policies for accomplishing performance standards.&rdquo;</strong> Therefore, direction is the <strong>essence of the management process</strong>.</p>
+</blockquote>
+<p><strong>মনে রাখো:</strong> Direction = হৃদয় (heart), যেমন হৃদপিণ্ড সারা শরীরে রক্ত পাঠায়। সংজ্ঞাদাতা: Earnest Dale।</p>
+<hr />
+<h1 id="c5">অধ্যায় ৫: Staffing Function of Management (কর্মী নিয়োগ কার্য)</h1>
+<p><strong>বিষয়সূচি:</strong> ১. Meaning of Staffing ২. Nature of Staffing ৩. Need for Manpower Planning ৪. Staffing Process ৫. Difference between Selection and Recruitment</p>
+<h2>১. Meaning of Staffing <span class="star">★</span> (Def ✓)</h2>
+<blockquote>
+<p>The managerial function of staffing involves <strong>managing the organisation&rsquo;s structure</strong> through proper and effective <strong>selection, appraisal and development</strong> of the personnel to fill the roles assigned to the employers/workforce.</p>
+<p>According to <strong>Theo Haimann</strong>, <strong>&ldquo;Staffing pertains to recruitment, selection, development and compensation of subordinates.&rdquo;</strong></p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> সঠিক লোক বাছাই, মূল্যায়ন ও দক্ষ করে গড়ে তুলে পদগুলো পূরণ করা।</p>
+<p><strong>উদাহরণ:</strong> ফার্মে নতুন পশু-চিকিৎসক দরকার। বিজ্ঞপ্তি দেওয়া, ইন্টারভিউ নেওয়া, নিয়োগ ও প্রশিক্ষণ দেওয়া, সবই staffing।</p>
+<h2>২. Nature of Staffing Function <span class="star">★</span> (R, ৩টি বৈশিষ্ট্য)</h2>
+<ul>
+<li><strong>Staffing is an important managerial function:</strong> Staffing is the most important managerial function, and it includes planning, organising, directing, and controlling. The operations of these four functions depend upon the human resources available through the staffing function. (অন্য ৪টি কাজ নির্ভর করে staffing এর দেওয়া মানুষের ওপর)</li>
+<li><strong>Staffing is a pervasive activity:</strong> It is carried out by all managers and in all types of concerns where business activities are carried out. (সব ম্যানেজার ও সব প্রতিষ্ঠানে)</li>
+<li><strong>Staffing is a continuous activity:</strong> Staffing continues throughout the life of an organisation due to the transfers and promotions that take place. (বদলি ও পদোন্নতির কারণে সবসময় চলে)</li>
+</ul>
+<h2>৩. Need for Manpower Planning (Staffing) (জনশক্তি পরিকল্পনার প্রয়োজন)</h2>
+<blockquote>
+<p>Manpower Planning is a <strong>two-phased process</strong> because it not only <strong>analyses the current human resources</strong> but also <strong>makes manpower forecasts</strong>, thereby drawing employment programs.</p>
+</blockquote>
+<p>সুবিধাগুলো (৬টি):</p>
+<ol>
+<li><strong>Shortages and surpluses can be identified</strong> so that quick action can be taken. (ঘাটতি ও উদ্বৃত্ত চেনা যায়)</li>
+<li>All <strong>recruitment and selection programs are based on workforce planning</strong>. (নিয়োগের ভিত্তি)</li>
+<li>Helps <strong>reduce labour costs</strong> as excess staff can be identified, avoiding overstaffing. (বাড়তি কর্মী এড়িয়ে খরচ কমে)</li>
+<li>Helps <strong>identify available talents</strong>, so training programs can be designed to develop them. (প্রতিভা চিনে প্রশিক্ষণ দেওয়া যায়)</li>
+<li>Helps in the <strong>growth and diversification of business</strong>. (ব্যবসার বৃদ্ধি ও বৈচিত্র্য)</li>
+<li>Helps the organisation realise the <strong>importance of workforce management</strong>, which stabilises a concern. (প্রতিষ্ঠান স্থিতিশীল হয়)</li>
+</ol>
+<h2>৪. Staffing Process / Steps Involved in Staffing <span class="star">★</span> (৮টি ধাপ)</h2>
+<p>a) <strong>Workforce requirements (জনশক্তির চাহিদা নির্ধারণ):</strong> প্রথম ধাপ। ভবিষ্যতে কত ও কেমন লোক লাগবে তার পূর্বাভাস ও হিসাব করা।</p>
+<p>b) <strong>Recruitment (নিয়োগের আহ্বান):</strong> চাহিদা জানার পর যোগ্য প্রার্থীদের কাছ থেকে আবেদন আহ্বান করা।</p>
+<p>c) <strong>Selection (বাছাই):</strong> আবেদনগুলো যাচাই-বাছাই করে উপযুক্ত প্রার্থীকে নিয়োগ দেওয়া।</p>
+<p>d) <strong>Orientation and placement (পরিচিতি ও পদায়ন):</strong> নিয়োগপ্রাপ্তদের কাজের পরিবেশ ও ইউনিটের সাথে পরিচয় করানো (orientation)। <strong>Placement = putting the right man on the right job.</strong></p>
+<p>e) <strong>Training and development (প্রশিক্ষণ ও উন্নয়ন):</strong> কর্মীদের দক্ষতা বাড়ানো এবং গুরুত্বপূর্ণ কাজ বা পরীক্ষা দিয়ে তাদের কর্মক্ষমতা যাচাই করা।</p>
+<p>f) <strong>Remuneration ✓ (পারিশ্রমিক):</strong> It is monetary compensation to the employees for their work performance. This is given according to the nature of the job: skilled or unskilled, physical or mental. (কাজের ধরন অনুযায়ী আর্থিক প্রতিদান)</p>
+<p>g) <strong>Performance evaluation (কর্মমূল্যায়ন):</strong> কর্মীদের আচরণ, মনোভাব ও কাজ সম্পর্কে মত নিয়মিত রেকর্ড ও মূল্যায়ন করা।</p>
+<p>h) <strong>Promotion and transfer (পদোন্নতি ও বদলি):</strong> <strong>Promotion is a non-monetary incentive</strong> where the worker is shifted to a higher job with bigger responsibilities. Transfer = একই প্রতিষ্ঠানের অন্য ইউনিট বা শাখায় বদলি।</p>
+<p><strong>মনে রাখার কৌশল:</strong> Requirement → Recruitment → Selection → Orientation → Training → Remuneration → Evaluation → Promotion</p>
+<h2>৫. Difference between Selection and Recruitment <span class="star">★</span> (100%)</h2>
+<blockquote>
+<p>Selection must be differentiated from recruitment, though these are <strong>two phases of the employment process</strong>. Recruitment is a <strong>positive process</strong> that motivates more candidates to apply for the job. Selection is a <strong>negative process</strong> as the inappropriate candidates are rejected here. Recruitment <strong>precedes</strong> selection in the staffing process. Selection involves choosing the <strong>best candidate</strong> with the best abilities, skills and knowledge for the job.</p>
+</blockquote>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Recruitment</th>
+<th>Selection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive process (আরও প্রার্থীকে আবেদনে উৎসাহিত করে)</td>
+<td>Negative process (অযোগ্যদের বাদ দেয়)</td>
+</tr>
+<tr>
+<td>আগে হয় (precedes selection)</td>
+<td>পরে হয়</td>
+</tr>
+<tr>
+<td>বেশি প্রার্থী আকর্ষণ করা উদ্দেশ্য</td>
+<td>সেরা প্রার্থী বাছাই করা উদ্দেশ্য</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>উদাহরণ:</strong> ফার্মের জন্য ৫০ জন আবেদন করল (recruitment)। পরীক্ষা ও ইন্টারভিউ নিয়ে ৩ জনকে নিয়োগ দেওয়া হলো (selection)।</p>
+<hr />
+<h1 id="c6">অধ্যায় ৬: Controlling Function of Management (নিয়ন্ত্রণ কার্য)</h1>
+<p><strong>বিষয়সূচি:</strong> ১. What is Controlling? ২. Why are controls needed? ৩. How can good control be achieved? (৩.১ Problem Avoidance, ৩.২ Control of specific actions, ৩.৩ Control of results, ৩.৪ Control of personnel)</p>
+<h2>১. What is Controlling?</h2>
+<blockquote>
+<p>Controlling is one of the managerial functions like planning, organizing, staffing and directing. It is an important function because it helps to <strong>check the errors and to take corrective action</strong> so that <strong>deviation from standards is minimized</strong> and stated goals of the organization are achieved in a desired manner.</p>
+<p>According to modern concepts, control is a <strong>foreseeing action</strong> whereas the earlier concept of control was used only when errors were detected. <strong>Control in management means setting standards, measuring actual performance and taking corrective action.</strong></p>
+</blockquote>
+<p><strong>মনে রাখো (৩ ধাপ):</strong> Standard ঠিক করা → প্রকৃত কাজ মাপা → সংশোধন করা</p>
+<h3>Henri Fayol এর সংজ্ঞা <span class="star">★</span> (100%)</h3>
+<blockquote>
+<p>In 1916, <strong>Henri Fayol</strong> formulated one of the first definitions of control: <strong>&ldquo;Control of an undertaking consists of seeing that everything is being carried out in accordance with the plan which has been adopted, the orders which have been given, and the principles which have been laid down. Its object is to point out mistakes in order that they may be rectified and prevented from recurring.&rdquo;</strong></p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> সবকিছু পরিকল্পনা, আদেশ ও নীতি অনুযায়ী হচ্ছে কি না দেখা। উদ্দেশ্য: ভুল চিহ্নিত করা, ঠিক করা ও যেন আবার না ঘটে।</p>
+<p><strong>উদাহরণ:</strong> লক্ষ্য দৈনিক ১০০ লিটার দুধ। বাস্তবে ৭০ লিটার হলে কারণ খুঁজে (যেমন খাবারের মান) ঠিক করা।</p>
+<h2>২. Why are controls needed?</h2>
+<blockquote>
+<p>If all personnel always did what was best for the organization, control and even management would not be needed. But individuals are sometimes unable or unwilling to act in the organization&rsquo;s best interest, so a set of controls must be implemented to <strong>guard against undesirable behaviour and to encourage desirable actions</strong>.</p>
+</blockquote>
+<p><strong>কারণ ১: Personal limitations (ব্যক্তিগত সীমাবদ্ধতা):</strong> People may lack requisite <strong>ability, training, or information</strong>, and human beings often cannot process new information optimally or make consistent decisions. (যোগ্যতা, প্রশিক্ষণ বা তথ্যের অভাব থাকতে পারে)</p>
+<p><strong>কারণ ২: Goal incongruence (লক্ষ্যের অমিল):</strong> Even if employees are properly equipped, some choose not to perform well because <strong>individual goals and organizational goals may not coincide</strong>. (ব্যক্তির লক্ষ্য ও প্রতিষ্ঠানের লক্ষ্য না মিললে)</p>
+<p><strong>নিয়ন্ত্রণ না থাকলে:</strong> Inadequate control can result in lower performance or a higher risk of poor performance. At the extreme, the outcome could be <strong>organizational failure</strong>. (খারাপ ক্ষেত্রে প্রতিষ্ঠান ব্যর্থ হতে পারে)</p>
+<h2>৩. How can good control be achieved? <span class="star">★</span></h2>
+<blockquote>
+<p>Good control can be achieved by <strong>avoiding some behavioural problems</strong> and/or by <strong>implementing one or more types of control</strong> to protect against the remaining problems.</p>
+</blockquote>
+<p>চারটি উপায়: ৩.১ Problem Avoidance, ৩.২ Control of specific actions, ৩.৩ Control of results, ৩.৪ Control of personnel</p>
+<h3>৩.১ Problem Avoidance <span class="star">★</span> (100%) (সমস্যা এড়ানো)</h3>
+<ol>
+<li><strong>Automation:</strong> Computers and other means of automation reduce the organization&rsquo;s exposure to control problems. (স্বয়ংক্রিয় ব্যবস্থা)</li>
+<li><strong>Centralization:</strong> If a manager makes all the decisions in certain areas, the problems in those areas can be controlled in a much better way. (সিদ্ধান্ত একজনের হাতে)</li>
+<li><strong>Risk-sharing:</strong> Sharing risk with an outside body, such as an <strong>insurance company</strong>. Many companies bond employees in sensitive positions. (বীমা কোম্পানির সাথে ঝুঁকি ভাগ)</li>
+<li><strong>Eliminating a business or operation:</strong> Managers eliminate problems by turning over potential profits and associated risk to a third party, for example, by <strong>subcontracting or divesting</strong>. (সাবকন্ট্রাক্ট বা বিক্রি করে দেওয়া)</li>
+</ol>
+<p><strong>উদাহরণ:</strong> দুধ দোহনে মেশিন ব্যবহার (automation), গরুর বীমা করা (risk-sharing)।</p>
+<h3>৩.২ Control of specific actions <span class="star">★</span> (100%) (নির্দিষ্ট কাজের নিয়ন্ত্রণ)</h3>
+<blockquote>
+<p>Through the control of specific actions, an organization attempts to ensure that individuals perform roles that are known to be desirable.</p>
+</blockquote>
+<ol>
+<li><strong>Behavioural and administrative constraints:</strong> Behavioural constraints such as <strong>key-personnel identification systems</strong>, and administrative constraints such as <strong>segregation of duties</strong>, which make it very difficult for one person to carry out an improper act. (একজনের পক্ষে অন্যায় করা কঠিন করা)</li>
+<li><strong>Action accountability:</strong> <strong>Tracking and reporting of actual behaviours</strong> of the employees. The objective is to motivate employees to behave appropriately in the future. (আচরণ ট্র্যাক ও রিপোর্ট করা)</li>
+<li><strong>Pre-action review:</strong> <strong>Observing the work of others before the activity is complete</strong>, for example, through direct supervision, formal planning reviews, and approvals on proposals for expenditures. (কাজ শেষের আগেই পর্যালোচনা)</li>
+</ol>
+<p><strong>উদাহরণ:</strong> ক্যাশ রাখা ও হিসাব রাখা দুজন আলাদা মানুষ করলে (segregation of duties) চুরি কঠিন হয়।</p>
+<h3>৩.৩ Control of results <span class="star">★</span> (100%) (ফলাফলের নিয়ন্ত্রণ)</h3>
+<blockquote>
+<p>Control can also be accomplished by focusing on results. This type of control comes in only one basic form, which results in <strong>accountability</strong>, which involves <strong>holding employees responsible for certain results</strong>. Results-accountability systems are effective only if employees feel that their efforts will be <strong>noticed and rewarded</strong> in some significant way.</p>
+</blockquote>
+<p><strong>সহজ কথা:</strong> কর্মীকে ফলের জন্য দায়ী করা; তবে কাজ কাজের স্বীকৃতি ও পুরস্কার পেলেই এটি কার্যকর। <em>উদাহরণ:</em> মাসে লক্ষ্যমাত্রার বেশি দুধ বিক্রি করলে বোনাস।</p>
+<h3>৩.৪ Control of personnel (কর্মীদের নিয়ন্ত্রণ)</h3>
+<blockquote>
+<p>A third type of control can be called personnel control because it <strong>emphasizes reliance on the personnel</strong> involved to do what is best for the organization. It can be very effective in some situations, such as in a <strong>small family business or a professional partnership</strong>, because the underlying causes of the needs are minimal.</p>
+</blockquote>
+<p>এটি যেভাবে করা যায়:</p>
+<ul>
+<li><strong>Upgrading the capabilities of personnel</strong> in key positions, such as tightening hiring policies, implementing training programs, or improving job assignments. (যোগ্যতা বাড়ানো)</li>
+<li><strong>Improving communications</strong> to help individuals understand their roles better and coordinate with other groups. (যোগাযোগ উন্নত করা)</li>
+<li><strong>Encouraging peer (or subordinate) control</strong> by establishing <strong>cohesive work groups with shared goals</strong>. (সমবয়সীদের মধ্যে পারস্পরিক নিয়ন্ত্রণ)</li>
+</ul>
+<p><strong>উদাহরণ:</strong> ছোট পারিবারিক খামারে সবাই একে অপরকে চেনে, তাই কর্মীর ওপর আস্থা রেখেই কাজ চলে।</p>
+<p><strong>৪টি নিয়ন্ত্রণ উপায়ের মনে রাখার কৌশল:</strong> <strong>P-S-R-P</strong> → Problem avoidance, Specific actions, Results, Personnel</p></main>
+<button id="up" aria-label="উপরে">↑</button>
+<script>
+(function(){
+var r=document.documentElement,fs=18,S={};
+function g(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var t=g('th');if(t)r.setAttribute('data-theme',t);
+var f=parseInt(g('fs'));if(f>=14&&f<=26)fs=f;
+function af(){r.style.setProperty('--fs',fs+'px')}af();
+document.getElementById('fp').onclick=function(){fs=Math.min(26,fs+1);af();s('fs',fs)};
+document.getElementById('fm').onclick=function(){fs=Math.max(14,fs-1);af();s('fs',fs)};
+document.getElementById('th').onclick=function(){
+ var d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+ d=d==='dark'?'light':'dark';r.setAttribute('data-theme',d);s('th',d)};
+var as=[].slice.call(document.querySelectorAll('#nv a'));
+as.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
+ document.getElementById(a.dataset.t).scrollIntoView({behavior:'smooth'})})});
+var hs=as.map(function(a){return document.getElementById(a.dataset.t)});
+var up=document.getElementById('up'),pg=document.getElementById('pg');
+up.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+function sc(){
+ var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ pg.style.width=(h>0?y/h*100:0)+'%';up.style.display=y>600?'block':'none';
+ var c=-1;hs.forEach(function(e,i){if(e.getBoundingClientRect().top<140)c=i});
+ as.forEach(function(a,i){a.classList.toggle('on',i===c)});if(c!==S.k){S.k=c;var n=document.getElementById('nv'),b=as[c];if(b){n.scrollLeft=b.offsetLeft-n.clientWidth/2+b.offsetWidth/2}}
+}
+var tk=0;addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(function(){tk=0;sc()})}},{passive:true});sc();
+})();
+</script></body></html>
