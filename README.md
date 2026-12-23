@@ -2,6 +2,7 @@
 
 মূল পাতা `index.html` থেকে সব নোটে যাওয়া যায়।
 
+- `horticulture/` Horticulture (লেকচার ১, ৬, ১৩)
 - `agb131/` Principles of Marketing
 - `agb101/` Principles of Management
 
